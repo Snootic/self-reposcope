@@ -54,37 +54,37 @@ tspan {
 </defs>
 <rect width="370" height="10" x="20" y="60" rx="5" ry="5" fill='#ccc' />
 <g clip-path="url(#roundedClip)">
-    <rect x="20" y="60" width="104" height="10" fill="#3572A5"> <title>Python 28.09%</title> </rect>
-    <rect x="124" y="60" width="99" height="10" fill="#3178c6"> <title>TypeScript 26.67%</title> </rect>
-    <rect x="223" y="60" width="90" height="10" fill="#DA5B0B"> <title>Jupyter Notebook 24.32%</title> </rect>
-    <rect x="313" y="60" width="40" height="10" fill="#dea584"> <title>Rust 10.72%</title> </rect>
-    <rect x="353" y="60" width="14" height="10" fill="#663399"> <title>CSS 3.72%</title> </rect>
-    <rect x="367" y="60" width="10" height="10" fill="#f1e05a"> <title>JavaScript 2.59%</title> </rect>
-    <rect x="377" y="60" width="7" height="10" fill="#e34c26"> <title>HTML 1.93%</title> </rect>
-    <rect x="384" y="60" width="4" height="10" fill="#b07219"> <title>Java 1.17%</title> </rect>
-    <rect x="388" y="60" width="2" height="10" fill="#89e051"> <title>Shell 0.63%</title> </rect>
-    <rect x="390" y="60" width="0" height="10" fill="#f34b7d"> <title>C++ 0.12%</title> </rect>
-    <rect x="390" y="60" width="0" height="10" fill="#15dcdc"> <title>VBScript 0.04%</title> </rect>
-    <rect x="390" y="60" width="0" height="10" fill="#198CE7"> <title>R 0.00%</title> </rect>
-    <rect x="390" y="60" width="0" height="10" fill="#e16737"> <title>MATLAB 0.00%</title> </rect>
+    <rect x="20" y="60" width="103" height="10" fill="#3572A5"> <title>Python 27.74%</title> </rect>
+    <rect x="123" y="60" width="97" height="10" fill="#3178c6"> <title>TypeScript 26.34%</title> </rect>
+    <rect x="220" y="60" width="89" height="10" fill="#DA5B0B"> <title>Jupyter Notebook 24.03%</title> </rect>
+    <rect x="309" y="60" width="41" height="10" fill="#dea584"> <title>Rust 11.15%</title> </rect>
+    <rect x="350" y="60" width="15" height="10" fill="#663399"> <title>CSS 4.06%</title> </rect>
+    <rect x="365" y="60" width="10" height="10" fill="#f1e05a"> <title>JavaScript 2.82%</title> </rect>
+    <rect x="375" y="60" width="7" height="10" fill="#e34c26"> <title>HTML 1.90%</title> </rect>
+    <rect x="382" y="60" width="4" height="10" fill="#b07219"> <title>Java 1.16%</title> </rect>
+    <rect x="386" y="60" width="2" height="10" fill="#89e051"> <title>Shell 0.63%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#f34b7d"> <title>C++ 0.12%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#15dcdc"> <title>VBScript 0.04%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#198CE7"> <title>R 0.00%</title> </rect>
+    <rect x="388" y="60" width="0" height="10" fill="#e16737"> <title>MATLAB 0.00%</title> </rect>
 </g>
 <g id="lang_legend">
 <circle cx="30" cy="100" r="6" fill="#3572A5" />
-<text x="46" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Python</tspan> 28.09%</text>
+<text x="46" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Python</tspan> 27.74%</text>
 <circle cx="225" cy="100" r="6" fill="#3178c6" />
-<text x="241" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>TypeScript</tspan> 26.67%</text>
+<text x="241" y="104" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>TypeScript</tspan> 26.34%</text>
 <circle cx="30" cy="124" r="6" fill="#DA5B0B" />
-<text x="46" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Jupyter Notebook</tspan> 24.32%</text>
+<text x="46" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Jupyter Notebook</tspan> 24.03%</text>
 <circle cx="225" cy="124" r="6" fill="#dea584" />
-<text x="241" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Rust</tspan> 10.72%</text>
+<text x="241" y="128" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Rust</tspan> 11.15%</text>
 <circle cx="30" cy="148" r="6" fill="#663399" />
-<text x="46" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>CSS</tspan> 3.72%</text>
+<text x="46" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>CSS</tspan> 4.06%</text>
 <circle cx="225" cy="148" r="6" fill="#f1e05a" />
-<text x="241" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>JavaScript</tspan> 2.59%</text>
+<text x="241" y="152" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>JavaScript</tspan> 2.82%</text>
 <circle cx="30" cy="172" r="6" fill="#e34c26" />
-<text x="46" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>HTML</tspan> 1.93%</text>
+<text x="46" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>HTML</tspan> 1.90%</text>
 <circle cx="225" cy="172" r="6" fill="#b07219" />
-<text x="241" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Java</tspan> 1.17%</text>
+<text x="241" y="176" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Java</tspan> 1.16%</text>
 <circle cx="30" cy="196" r="6" fill="#89e051" />
 <text x="46" y="200" font-size="13" font-family="system-ui, -apple-system, sans-serif" fill='currentColor'><tspan>Shell</tspan> 0.63%</text>
 <circle cx="225" cy="196" r="6" fill="#f34b7d" />
